@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173b32">
+    <title>Five-letter word finder</title>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="Word tools"><a href="./">Word grid solver</a> / <a href="./finder.html" aria-current="page">Five-letter word finder</a></nav>
+      <header>
+        <p class="eyebrow">FIND THE LETTERS</p>
+        <h1>Five-letter word finder</h1>
+        <p>Find five-letter words containing all your letters, in any position. Repeated letters must appear at least that many times.</p>
+      </header>
+      <form id="finder-form" novalidate>
+        <label for="letters">Letters (1 to 5)</label>
+        <input id="letters" type="text" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="letters-help">
+        <p id="letters-help">Use English letters only. For example, EE finds words with at least two Es.</p>
+        <div class="actions">
+          <button id="find" type="submit">Find words</button>
+          <button id="clear-letters" type="button" class="secondary">Clear</button>
+        </div>
+      </form>
+      <p id="finder-status" role="status" aria-live="polite">Enter letters to get started.</p>
+      <section aria-labelledby="results-heading">
+        <h2 id="results-heading">Words</h2>
+        <ol id="finder-results"></ol>
+      </section>
+      <footer>English words only, no punctuation. Results depend on the bundled dictionary.
+        <a href="./dictionary.html">Dictionary &amp; license</a> /
+        <a href="https://github.com/erin-sanders/word-grid-solver">Source</a>
+      </footer>
+    </main>
+    <script type="module" src="./src/finder-page.ts"></script>
+  </body>
+</html>
