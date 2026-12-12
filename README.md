@@ -27,6 +27,13 @@ Tab moves between controls; arrow keys navigate grid cells, and Enter submits.
 Editing the grid, grid size, or minimum clears old results and cancels any
 outstanding worker so stale paths cannot reappear.
 
+### Five-letter word finder
+
+Open **Five-letter word finder** from the navigation. Enter 1 to 5 English
+letters to find every five-letter dictionary word containing all of them in
+any position. Repeated letters require at least that many occurrences: `EE`
+requires two Es. Results are alphabetical and use the same bundled dictionary.
+
 ## Dictionary
 
 The bundle contains **196,726 words**, exported from
